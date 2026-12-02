@@ -1,3 +1,2 @@
-// FRAGMENT 02 / 07 — DIAGNOSTIC
-  const log = (message) => recovered.push(message);
-  log("[CORE] Restoring original exit protocol...");
+// FRAGMENT 06 / 07 — UNEXPECTED RESULT
+  log("[EXIT] No exit protocol could be restored.");
