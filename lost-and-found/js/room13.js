@@ -83,6 +83,9 @@ window.roomInteractions[13] = {
       text-align: center;
     `;
 
+    terminal.style.setProperty("--scroll-thumb", "#a49368");
+    terminal.style.setProperty("--scroll-track", "#252318");
+
     const heading = document.createElement("div");
     heading.textContent = "MISSING PERSON ARCHIVE // UNIT 13";
     heading.style.cssText = `

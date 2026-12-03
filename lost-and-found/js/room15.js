@@ -69,6 +69,9 @@ window.roomInteractions[15] = {
       text-align: center;
     `;
 
+    terminal.style.setProperty("--scroll-thumb", "#a49368");
+    terminal.style.setProperty("--scroll-track", "#252318");
+
     const heading = document.createElement("div");
     heading.textContent = "OFFICIAL NOTICE BOARD // UNIT 15";
     heading.style.cssText = `

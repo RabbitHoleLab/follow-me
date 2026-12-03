@@ -203,7 +203,20 @@
         padding: 28px 18px;
       }
     }
-  </style>
+  
+/* Immersive scrollbars — vertical and horizontal */
+:root {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scroll-thumb) var(--scroll-track);
+  --scroll-thumb: #4b9970;
+  --scroll-track: #07130e;
+}
+* { scrollbar-width: thin; scrollbar-color: var(--scroll-thumb) var(--scroll-track); }
+*::-webkit-scrollbar { width: 9px; height: 9px; }
+*::-webkit-scrollbar-track, *::-webkit-scrollbar-corner { background: var(--scroll-track); }
+*::-webkit-scrollbar-thumb { background: var(--scroll-thumb); border: 2px solid var(--scroll-track); border-radius: 6px; }
+@media (forced-colors: active) { * { scrollbar-color: auto; } }
+</style>
 </head>
 
 <body>

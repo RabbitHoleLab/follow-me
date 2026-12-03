@@ -612,3 +612,16 @@ main.revelation-mode .forbidden-routes { display: none; }
   text-shadow: 0 0 8px rgba(0, 255, 102, 0.7);
   text-decoration: underline;
 }
+
+/* Immersive scrollbars — vertical and horizontal */
+:root {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scroll-thumb) var(--scroll-track);
+  --scroll-thumb: #4b9970;
+  --scroll-track: #020907;
+}
+* { scrollbar-width: thin; scrollbar-color: var(--scroll-thumb) var(--scroll-track); }
+*::-webkit-scrollbar { width: 9px; height: 9px; }
+*::-webkit-scrollbar-track, *::-webkit-scrollbar-corner { background: var(--scroll-track); }
+*::-webkit-scrollbar-thumb { background: var(--scroll-thumb); border: 2px solid var(--scroll-track); border-radius: 6px; }
+@media (forced-colors: active) { * { scrollbar-color: auto; } }
